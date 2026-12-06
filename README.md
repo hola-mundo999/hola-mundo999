@@ -104,6 +104,7 @@ Tracks official IOST notices, routines and results for TU CSIT students.
 <table>
 <thead><tr><th>Project</th><th>About</th><th>Language</th><th>Demo</th></tr></thead>
 <tbody>
+<tr><td><a href="https://github.com/hola-mundo999/5th-sem-lab"><strong>5Th Sem Lab</strong></a></td><td>A project by Samyog.</td><td>HTML</td><td>—</td></tr>
 <tr><td><a href="https://github.com/hola-mundo999/country-info-app"><strong>Country Explorer</strong></a></td><td>Explore country profiles, geographic data and key facts.</td><td>CSS</td><td><a href="https://country-info-explorer-phi.vercel.app">Live ↗</a></td></tr>
 <tr><td><a href="https://github.com/hola-mundo999/github-user-finder"><strong>GitHub Finder</strong></a></td><td>Search GitHub users and explore their public profiles.</td><td>CSS</td><td><a href="https://github-user-finder-jade-alpha.vercel.app">Live ↗</a></td></tr>
 <tr><td><a href="https://github.com/hola-mundo999/note-app"><strong>NoteNest</strong></a></td><td>A minimalist Markdown notebook for notes and study.</td><td>JavaScript</td><td><a href="https://note-app-nu-two.vercel.app">Live ↗</a></td></tr>
