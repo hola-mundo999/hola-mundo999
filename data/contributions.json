@@ -1,32 +1,28 @@
 {
   "username": "hola-mundo999",
-  "generated_at": "2026-12-05T20:30:45Z",
+  "generated_at": "2026-12-06T07:36:24Z",
   "range": {
-    "start": "2025-11-30",
-    "end": "2026-12-05"
+    "start": "2025-12-07",
+    "end": "2026-12-06"
   },
-  "total_contributions": 353,
-  "active_days": 43,
-  "avg_per_active_day": 8.2,
+  "total_contributions": 357,
+  "active_days": 44,
+  "avg_per_active_day": 8.1,
   "current_streak": {
-    "length": 28,
+    "length": 29,
     "start": "2026-11-08",
-    "end": "2026-12-05"
+    "end": "2026-12-06"
   },
   "longest_streak": {
-    "length": 28,
+    "length": 29,
     "start": "2026-11-08",
-    "end": "2026-12-05"
+    "end": "2026-12-06"
   },
   "best_day": {
     "date": "2026-10-24",
     "count": 62
   },
   "monthly": [
-    {
-      "month": "2025-11",
-      "total": 0
-    },
     {
       "month": "2025-12",
       "total": 0
@@ -77,45 +73,10 @@
     },
     {
       "month": "2026-12",
-      "total": 28
+      "total": 32
     }
   ],
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-01",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-04",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-05",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-06",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-07",
       "count": 0,
@@ -1933,8 +1894,13 @@
     },
     {
       "date": "2026-12-05",
-      "count": 5,
+      "count": 8,
       "level": 2
+    },
+    {
+      "date": "2026-12-06",
+      "count": 1,
+      "level": 1
     }
   ]
 }
