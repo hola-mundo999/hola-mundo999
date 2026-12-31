@@ -1,13 +1,7 @@
 {
-  "last_successful_utc_date": "2026-12-30",
-  "last_successful_utc_slot": "12",
+  "last_successful_utc_date": "2026-12-31",
+  "last_successful_utc_slot": "18",
   "completed_utc_slots": {
-    "2026-12-17": [
-      "00",
-      "06",
-      "12",
-      "18"
-    ],
     "2026-12-18": [
       "00",
       "06",
@@ -82,6 +76,9 @@
       "00",
       "06",
       "12"
+    ],
+    "2026-12-31": [
+      "18"
     ]
   },
   "purpose": "Four transparent scheduled profile-maintenance heartbeats per UTC day"
